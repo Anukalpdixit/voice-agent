@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Voice Tutor",
+  "description": "A low-latency, interruptible AI voice tutor using Gemini 2.5 Flash for reasoning and TTS. Features real-time voice activity detection (VAD) for natural turn-taking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
